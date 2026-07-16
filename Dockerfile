@@ -1,4 +1,4 @@
-FROM nginx:1.29.4-alpine-slim
+FROM nginx:1.31.2-alpine-slim
 
 EXPOSE 80
 EXPOSE 443
