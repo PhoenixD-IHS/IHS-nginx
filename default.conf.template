@@ -25,8 +25,8 @@ server {
 	${NGINX_ALLOW}
 	deny all;	
 
-	ssl_certificate /etc/ssl/nginx/${NGINX_HOST}.crt;
-	ssl_certificate_key /etc/ssl/nginx/${NGINX_HOST}.key;
+	ssl_certificate /etc/ssl/nginx/fullchain.pem;
+	ssl_certificate_key /etc/ssl/nginx/privkey.pem;
 
 	ssl_session_timeout 1d;
 	ssl_session_cache shared:MozSSL:10m;  # about 40000 sessions
